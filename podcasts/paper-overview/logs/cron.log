@@ -785,3 +785,27 @@ Failed to authenticate. API Error: 401 OAuth access token has expired. Re-authen
 Failed to authenticate. API Error: 401 OAuth access token has expired. Re-authenticate to continue.
 === 2026-12-30T05:15:43-08:00 done  paper-overview (exit 0) (retry 5, --model claude-haiku-4-5-20251001) ===
 === 2026-12-30T05:15:43-08:00 FAILED: no episode produced for paper-overview after all retries ===
+=== 2027-01-01T05:00:05-08:00 start paper-overview ===
+Failed to authenticate. API Error: 401 OAuth access token has expired. Re-authenticate to continue.
+=== 2027-01-01T05:00:13-08:00 done  paper-overview (exit 0) ===
+=== 2027-01-01T05:00:13-08:00 no episode produced for paper-overview; retrying in 180s ===
+=== 2027-01-01T05:03:13-08:00 start paper-overview (retry 1) ===
+Failed to authenticate. API Error: 401 OAuth access token has expired. Re-authenticate to continue.
+=== 2027-01-01T05:03:18-08:00 done  paper-overview (exit 0) (retry 1) ===
+=== 2027-01-01T05:03:18-08:00 no episode produced for paper-overview; retrying in 180s ===
+=== 2027-01-01T05:06:18-08:00 start paper-overview (retry 2, --model claude-sonnet-4-6) ===
+Failed to authenticate. API Error: 401 OAuth access token has expired. Re-authenticate to continue.
+=== 2027-01-01T05:06:22-08:00 done  paper-overview (exit 0) (retry 2, --model claude-sonnet-4-6) ===
+=== 2027-01-01T05:06:22-08:00 no episode produced for paper-overview; retrying in 180s ===
+=== 2027-01-01T05:09:22-08:00 start paper-overview (retry 3, --model claude-sonnet-4-6) ===
+Failed to authenticate. API Error: 401 OAuth access token has expired. Re-authenticate to continue.
+=== 2027-01-01T05:09:26-08:00 done  paper-overview (exit 0) (retry 3, --model claude-sonnet-4-6) ===
+=== 2027-01-01T05:09:26-08:00 no episode produced for paper-overview; retrying in 180s ===
+=== 2027-01-01T05:12:26-08:00 start paper-overview (retry 4, --model claude-haiku-4-5-20251001) ===
+Failed to authenticate. API Error: 401 OAuth access token has expired. Re-authenticate to continue.
+=== 2027-01-01T05:12:31-08:00 done  paper-overview (exit 0) (retry 4, --model claude-haiku-4-5-20251001) ===
+=== 2027-01-01T05:12:31-08:00 no episode produced for paper-overview; retrying in 180s ===
+=== 2027-01-01T05:15:31-08:00 start paper-overview (retry 5, --model claude-haiku-4-5-20251001) ===
+Failed to authenticate. API Error: 401 OAuth access token has expired. Re-authenticate to continue.
+=== 2027-01-01T05:15:35-08:00 done  paper-overview (exit 0) (retry 5, --model claude-haiku-4-5-20251001) ===
+=== 2027-01-01T05:15:35-08:00 FAILED: no episode produced for paper-overview after all retries ===
